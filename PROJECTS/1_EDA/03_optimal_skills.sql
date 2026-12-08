@@ -30,6 +30,7 @@ ORDER BY optimal_score DESC
 LIMIT 25;
 
 /*
+QUERY OUTPUT
 ────────────┬───────────────┬──────────────┬─────────────────┬───────────────┐
 │   skills   │ median_salary │ demand_count │ ln_demand_count │ optimal_score │
 │  varchar   │    double     │    int64     │     double      │    double     │
